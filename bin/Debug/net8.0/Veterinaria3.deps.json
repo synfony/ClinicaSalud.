@@ -6,15 +6,15 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v8.0": {
-      "ClinicaSalud./1.0.0": {
+      "Veterinaria3/1.0.0": {
         "runtime": {
-          "ClinicaSalud..dll": {}
+          "Veterinaria3.dll": {}
         }
       }
     }
   },
   "libraries": {
-    "ClinicaSalud./1.0.0": {
+    "Veterinaria3/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/Coder/Escritorio/ClinicaSalud./ClinicaSalud..csproj": {}
+    "C:\\Users\\Wilson\\Downloads\\Veterinaria3\\Veterinaria3\\Veterinaria3.csproj": {}
   },
   "projects": {
-    "/home/Coder/Escritorio/ClinicaSalud./ClinicaSalud..csproj": {
+    "C:\\Users\\Wilson\\Downloads\\Veterinaria3\\Veterinaria3\\Veterinaria3.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/Coder/Escritorio/ClinicaSalud./ClinicaSalud..csproj",
-        "projectName": "ClinicaSalud.",
-        "projectPath": "/home/Coder/Escritorio/ClinicaSalud./ClinicaSalud..csproj",
-        "packagesPath": "/home/Coder/.nuget/packages/",
-        "outputPath": "/home/Coder/Escritorio/ClinicaSalud./obj/",
+        "projectUniqueName": "C:\\Users\\Wilson\\Downloads\\Veterinaria3\\Veterinaria3\\Veterinaria3.csproj",
+        "projectName": "Veterinaria3",
+        "projectPath": "C:\\Users\\Wilson\\Downloads\\Veterinaria3\\Veterinaria3\\Veterinaria3.csproj",
+        "packagesPath": "C:\\Users\\Wilson\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Wilson\\Downloads\\Veterinaria3\\Veterinaria3\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/Coder/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\Wilson\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -32,7 +32,13 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -53,7 +59,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.120/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
